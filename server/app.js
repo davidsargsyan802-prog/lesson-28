@@ -25,6 +25,7 @@ app.locals.services = {
 
 app.use(cors({
   origin: "http://localhost:5173",
+  ptionsSuccessStatus: 200,
   credentials: true
 }));
 
