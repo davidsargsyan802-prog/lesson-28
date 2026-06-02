@@ -163,13 +163,40 @@ nav {
 
 .todo-item {
   padding: 12px 16px;
-
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
   background: rgba(255, 255, 255, 0.08);
 
   border-radius: 12px;
 
   text-align: left;
 }
+
+.todoButtonsHolding {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+
+  #trash {
+    background: linear-gradient(
+      135deg,
+      #f65c5c,
+      #f63b3b
+    )
+  }
+
+  #complete {
+    background: linear-gradient(
+      135deg,
+      #a4f65c,
+      #48f63b
+    )
+  }
+}
+
+
 
 .todo-item.completed {
   opacity: 0.6;

@@ -1,9 +1,19 @@
 var express = require('express');
+const { authcontroller } = require('../controller/AuthController');
 var router = express.Router();
 
-/* GET home page. */
-router.get('/', function(req, res, next) {
-  res.render('index', { title: 'Express' });
-});
+/* GET user. */
+router.get('/user', authcontroller.getUser);
+
+/* POST register info. */
+router.post('/user', authcontroller.PostRegInfo);
+
+/* POST login info. */
+router.post('/login', authcontroller.PostLoginInfo);
+/* POST logout info. */
+router.post('/logout', authcontroller.PostLogoutInfo);
+
+
+
 
 module.exports = router;
